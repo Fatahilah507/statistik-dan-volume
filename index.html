@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ujian Numerasi Kelas VI</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #f0f4f8; padding: 20px; font-family: 'Segoe UI', sans-serif; }
+        .card { margin-bottom: 25px; border: none; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        .card-header { background-color: #4a90e2; color: white; font-weight: bold; border-radius: 12px 12px 0 0 !important; }
+        .data-box { background: #ffffff; border: 1px dashed #4a90e2; padding: 15px; border-radius: 8px; text-align: center; margin: 15px 0; font-weight: bold; }
+        .instruction { font-size: 0.9rem; color: #d9534f; font-style: italic; font-weight: bold; }
+        #resultArea { display: none; margin-top: 30px; }
+        .score-box { background: white; padding: 30px; border-radius: 15px; border: 2px solid #4a90e2; text-align: center; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1 class="text-center mb-5">Latihan Soal Literasi Numerasi</h1>
+
+    <div class="card">
+        <div class="card-header">Soal 1: Penataan Meja Kelas (Luas & Keliling)</div>
+        <div class="card-body">
+            <p>Pak Guru ingin menata ulang ruang kelas VI yang berbentuk persegi panjang. Ruang kelas tersebut memiliki <strong>lebar 6 meter</strong> dan <strong>luas 48 meter persegi</strong>. Di sekeliling tembok kelas akan dipasang pita hias dengan harga <strong>Rp10.000,00 per meter</strong>.</p>
+            <p class="instruction">Berilah tanda centang pada pernyataan yang tepat (jawaban dapat lebih dari satu):</p>
+            <div class="form-check"><input class="form-check-input q1" type="checkbox" value="a"><label class="form-check-label">Panjang ruang kelas tersebut adalah 8 meter.</label></div>
+            <div class="form-check"><input class="form-check-input q1" type="checkbox" value="b"><label class="form-check-label">Keliling ruang kelas yang akan dipasang pita adalah 28 meter.</label></div>
+            <div class="form-check"><input class="form-check-input q1" type="checkbox" value="c"><label class="form-check-label">Biaya total yang harus dikeluarkan untuk membeli pita hias adalah Rp300.000,00.</label></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header">Soal 2: Koleksi Buku Cerita (Statistika)</div>
+        <div class="card-body">
+            <p>Berikut adalah data jumlah buku cerita yang dibaca oleh 20 siswa dalam satu bulan:</p>
+            <div class="data-box">
+                4, 5, 3, 6, 4, 5, 2, 7, 5, 4, <br>
+                3, 6, 5, 4, 2, 8, 4, 5, 6, 2
+            </div>
+            <p>Siswa yang membaca buku <strong>di atas rata-rata</strong> akan mendapatkan piagam penghargaan dari perpustakaan.</p>
+            <p class="instruction">Berilah tanda centang pada pernyataan yang tepat (jawaban dapat lebih dari satu):</p>
+            <div class="form-check"><input class="form-check-input q2" type="checkbox" value="a"><label class="form-check-label">Rata-rata jumlah buku yang dibaca oleh siswa adalah 4,5 buku.</label></div>
+            <div class="form-check"><input class="form-check-input q2" type="checkbox" value="b"><label class="form-check-label">Jumlah siswa yang mendapatkan piagam penghargaan adalah 8 anak.</label></div>
+            <div class="form-check"><input class="form-check-input q2" type="checkbox" value="c"><label class="form-check-label">Terdapat 12 siswa yang membaca buku di bawah atau sama dengan rata-rata.</label></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header">Soal 3: Mengisi Bak Mandi (Volume & Kapasitas)</div>
+        <div class="card-body">
+            <p>Ibu mengisi sebuah bak mandi berbentuk balok dengan ukuran <strong>panjang 100 cm, lebar 60 cm, dan tinggi 50 cm</strong>. Ibu menggunakan ember kecil berbentuk balok dengan ukuran <strong>panjang 20 cm, lebar 20 cm, dan tinggi 25 cm</strong>.</p>
+            <p class="instruction">Tentukan apakah pernyataan berikut Benar atau Salah:</p>
+            <table class="table table-bordered">
+                <thead class="table-light"><tr><th>Pernyataan</th><th class="text-center">Benar</th><th class="text-center">Salah</th></tr></thead>
+                <tbody>
+                    <tr><td>Volume ember kecil yang digunakan Ibu adalah 10.000 cm³.</td><td class="text-center"><input type="radio" name="q3r1" value="B"></td><td class="text-center"><input type="radio" name="q3r1" value="S"></td></tr>
+                    <tr><td>Ibu perlu menuangkan air sebanyak 30 kali ember untuk memenuhi bak tersebut.</td><td class="text-center"><input type="radio" name="q3r2" value="B"></td><td class="text-center"><input type="radio" name="q3r2" value="S"></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header">Soal 4: Nilai Try Out Matematika (Statistika)</div>
+        <div class="card-body">
+            <p>Data nilai Try Out Matematika dari 20 siswa adalah sebagai berikut:</p>
+            <div class="data-box">
+                70, 80, 75, 85, 90, 70, 80, 75, 80, 85, <br>
+                90, 70, 80, 85, 75, 80, 85, 90, 75, 80
+            </div>
+            <p>Siswa yang nilainya <strong>di bawah rata-rata</strong> harus mengikuti kelas remedial.</p>
+            <p class="instruction">Berilah tanda centang pada pernyataan yang tepat (jawaban dapat lebih dari satu):</p>
+            <div class="form-check"><input class="form-check-input q4" type="checkbox" value="a"><label class="form-check-label">Rata-rata nilai Try Out Matematika tersebut adalah 80.</label></div>
+            <div class="form-check"><input class="form-check-input q4" type="checkbox" value="b"><label class="form-check-label">Jumlah siswa yang tidak perlu mengikuti remedial (nilai >= rata-rata) adalah 13 anak.</label></div>
+            <div class="form-check"><input class="form-check-input q4" type="checkbox" value="c"><label class="form-check-label">Siswa yang nilainya tepat sama dengan rata-rata berjumlah 7 anak.</label></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header">Soal 5: Pengiriman Paket Sembako (Volume)</div>
+        <div class="card-body">
+            <p>Setiap kotak sembako berukuran <strong>40 cm x 30 cm x 20 cm</strong>. Kotak-kotak tersebut disusun di dalam bak truk berukuran <strong>400 cm x 210 cm x 100 cm</strong>.</p>
+            <p class="instruction">Tentukan apakah pernyataan berikut Benar atau Salah:</p>
+            <table class="table table-bordered">
+                <thead class="table-light"><tr><th>Pernyataan</th><th class="text-center">Benar</th><th class="text-center">Salah</th></tr></thead>
+                <tbody>
+                    <tr><td>Volume total ruang di dalam bak truk tersebut adalah 8.400.000 cm³.</td><td class="text-center"><input type="radio" name="q5r1" value="B"></td><td class="text-center"><input type="radio" name="q5r1" value="S"></td></tr>
+                    <tr><td>Bak truk tersebut mampu menampung maksimal 350 kotak sembako jika disusun rapat.</td><td class="text-center"><input type="radio" name="q5r2" value="B"></td><td class="text-center"><input type="radio" name="q5r2" value="S"></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="text-center mb-5">
+        <button class="btn btn-primary btn-lg px-5" onclick="calculateScore()">Kirim Jawaban</button>
+    </div>
+
+    <div id="resultArea" class="mb-5">
+        <div class="score-box">
+            <h3>Hasil Ujian Anda</h3>
+            <h1 id="finalScore" class="display-1 text-primary">0</h1>
+            <p id="scoreMessage" class="lead"></p>
+            <button class="btn btn-outline-secondary" onclick="window.location.reload()">Ulangi Ujian</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    function calculateScore() {
+        let score = 0;
+        
+        // Cek Soal 1 (Jawaban Benar: a dan b)
+        const q1 = Array.from(document.querySelectorAll('.q1:checked')).map(el => el.value);
+        if (q1.includes('a') && q1.includes('b') && q1.length === 2) score += 20;
+
+        // Cek Soal 2 (Jawaban Benar: a, b, dan c)
+        const q2 = Array.from(document.querySelectorAll('.q2:checked')).map(el => el.value);
+        if (q2.includes('a') && q2.includes('b') && q2.includes('c') && q2.length === 3) score += 20;
+
+        // Cek Soal 3 (Jawaban Benar: r1=B, r2=B)
+        const q3r1 = document.querySelector('input[name="q3r1"]:checked')?.value;
+        const q3r2 = document.querySelector('input[name="q3r2"]:checked')?.value;
+        if (q3r1 === 'B' && q3r2 === 'B') score += 20;
+
+        // Cek Soal 4 (Jawaban Benar: a dan b)
+        const q4 = Array.from(document.querySelectorAll('.q4:checked')).map(el => el.value);
+        if (q4.includes('a') && q4.includes('b') && q4.length === 2) score += 20;
+
+        // Cek Soal 5 (Jawaban Benar: r1=B, r2=B)
+        const q5r1 = document.querySelector('input[name="q5r1"]:checked')?.value;
+        const q5r2 = document.querySelector('input[name="q5r2"]:checked')?.value;
+        if (q5r1 === 'B' && q5r2 === 'B') score += 20;
+
+        // Tampilkan Hasil
+        document.getElementById('finalScore').innerText = score;
+        document.getElementById('resultArea').style.display = 'block';
+        window.scrollTo(0, document.body.scrollHeight);
+        
+        let msg = score >= 70 ? "Luar biasa! Terus pertahankan." : "Semangat! Belajar lagi ya.";
+        document.getElementById('scoreMessage').innerText = msg;
+    }
+</script>
+
+</body>
+</html>
